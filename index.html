@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hans Phone StoreNJ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="tron-background"></div>
+
+  <header>
+    <h1>📱 Hans Phone Store</h1>
+    <div id="cart-counter" onclick="openCart()">🛒 Cart: <span id="cart-count">0</span></div>
+  </header>
+
+  <section id="apple-section">
+    <h2 class="brand-title">🍎 Apple Products</h2>
+    <div id="apple-store" class="store-grid"></div>
+  </section>
+
+  <section id="nokia-section">
+    <h2 class="brand-title">📟 Nokia Products</h2>
+    <div id="nokia-store" class="store-grid"></div>
+  </section>
+
+  <div id="cart-popup">
+    <div id="cart-content" class="tron-card">
+      <h2>🛒 Your Cart</h2>
+      <ul id="cart-items"></ul>
+
+      <h3>Select Payment Method</h3>
+      <div id="cart-payments">
+        <img src="phones/cash on delivery.gif" alt="Cash on Delivery" class="payment" onclick="selectPayment('Cash on Delivery', this)">
+        <img src="phones/credit card.gif" alt="Credit Card" class="payment" onclick="selectPayment('Credit Card', this)">
+        <img src="phones/Gcash.gif" alt="GCash" class="payment" onclick="selectPayment('GCash', this)">
+        <img src="phones/maya.gif" alt="Maya" class="payment" onclick="selectPayment('Maya', this)">
+      </div>
+
+      <button id="checkout-btn" onclick="checkout()">💳 Checkout</button>
+      <button id="close-cart" onclick="closeCart()">❌ Close</button>
+    </div>
+  </div>
+
+  <canvas id="neon-trail"></canvas>
+
+  <script src="script.js"></script>
+  <script src="trail.js"></script>
+</body>
+</html>
